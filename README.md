@@ -167,3 +167,9 @@ The main choices, and what they cost, are written down in [`docs/decisions`](doc
 ## Contact Us
 
 We welcome feedback, suggestions and ideas!
+
+---
+
+## License
+
+All rights reserved — see LICENSE
